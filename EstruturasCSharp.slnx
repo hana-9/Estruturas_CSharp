@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../EstruturaRepeticao/EstruturaRepeticao.csproj" Id="e3000ac5-d8df-4e6e-8dc6-bfe3802c1236" />
+  <Project Path="../EstruturaSwitchCase/EstruturaSwitchCase.csproj" Id="2ff76a74-499f-4b8a-9f32-a1687ba20639" />
+  <Project Path="EstruturaDecisao.cs.csproj" />
+</Solution>
