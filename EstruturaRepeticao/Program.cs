@@ -16,6 +16,16 @@ using System;
 //Exercicio08DoWhile.Main(args);
 //Exercicio09DoWhile.Main(args);
 //Exercicio10DoWhile.Main(args);
+//Exercicio01For.Main(args);
+//Exercicio02For.Main(args);
+//Exercicio03For.Main(args);
+//Exercicio04For.Main(args);      
+//Exercicio05For.Main(args);
+//Exercicio06For.Main(args);
+//Exercicio07For.Main(args);
+//Exercicio08For.Main(args);
+//Exercicio09For.Main(args);
+Exercicio10For.Main(args);
 
 
 
